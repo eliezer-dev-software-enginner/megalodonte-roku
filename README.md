@@ -30,8 +30,13 @@ JDK 25 to build; the included Gradle Wrapper uses Gradle 9.2.0. From the
 repository root, run:
 
 ```sh
-./gradlew build
+./gradlew build publishToMavenLocal
 ```
+
+Generated applications use
+`com.github.eliezer-dev-software-enginner:megalodonte-roku:0.0.0` from JitPack
+by default. `publishToMavenLocal` keeps the local development coordinate
+`megalodonte:megalodonte-roku:0.1.0` available for `--mavenLocal` projects.
 
 The library can be used from a Java project that has it on its build classpath.
 For example, the exporter API accepts a scene, an application title, and a
